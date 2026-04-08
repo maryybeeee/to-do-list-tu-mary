@@ -1,7 +1,10 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import {
-  View, Text, TextInput, TouchableOpacity,
-  StyleSheet, Alert, Switch
+  Alert,
+  StyleSheet,
+  Switch,
+  Text, TextInput, TouchableOpacity,
+  View
 } from "react-native";
 import { createTask, updateTask } from "../api/taskService";
 
